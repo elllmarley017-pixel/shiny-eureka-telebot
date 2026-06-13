@@ -1,4 +1,4 @@
- 2. **Install System Dependencies**
+    **Install System Dependencies**
    ```bash
    pkg install python git ffmpeg clang -y
    
@@ -8,13 +8,13 @@
    pkg install libjpeg-turbo openssl libffi -y
    
    ```
- 3. **Repository Cloning**
+   **Repository Cloning**
    ```bash
    git clone https://github.com/elllmarley017-pixel/shiny-eureka-telebot.git](https://github.com/elllmarley017-pixel/shiny-eureka-telebot.git
    cd shiny-eureka-telebot
    
    ```
- 4. **Python Module Installation**
+   **Python Module Installation**
    Update the package management modules (pip, wheel, setuptools) first:
    ```bash
    python -m pip install --upgrade pip wheel setuptools
@@ -31,7 +31,7 @@
    
    ```
 ### 💻 Option B: Installing on Windows
-1. **Cloning the Repository**
+ 1. **Cloning the Repository**
    Open **Command Prompt (CMD)** or **PowerShell**, then run the command:
    ```cmd
    git clone https://github.com/elllmarley017-pixel/shiny-eureka-telebot.git](https://github.com/elllmarley017-pixel/shiny-eureka-telebot.git
@@ -50,7 +50,7 @@
    ```
 ## ⚙️ Bot Configuration
 Before running the bot, you must complete the internal configuration in the main script file.
-1. **Open Main File**
+ 1. **Open Main File**
    * **Termux / Linux:** Use a terminal text editor like nano:
      ```bash
      nano usbot-btn.py
