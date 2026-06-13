@@ -22,8 +22,8 @@ SCRIPT_DIR = Path(__file__).parent.absolute()
 TEMP_DIR = SCRIPT_DIR / "downloads_temp"
 TEMP_DIR.mkdir(parents=True, exist_ok=True)
 
-BOT_TOKEN = "8637402724:AAHxwG0UkYAyADEsbWwf8Ii7l4Km7XbmUQM"
-OWNER_ID = 8663973029  # Ganti dengan ID kamu
+BOT_TOKEN = "863xxxx:xxxxYAyADEsbWxxxxxKm7XbmUQM"
+OWNER_ID = 1234  # Ganti dengan ID kamu
 SUDO_USERS = {0}  # Tambah ID admin lain
 
 DEFAULT_BROADCAST_DELAY_MS = 1000
